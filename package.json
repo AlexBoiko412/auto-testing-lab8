@@ -1,0 +1,28 @@
+{
+  "name": "auto-testing-lab8",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "test:puppeteer": "jest puppeteer --verbose",
+    "test:testcafe": "testcafe chrome testcafe/ --reporter spec"
+  },
+  "dependencies": {
+    "puppeteer": "^21.0.0",
+    "tslib": "^2.8.1"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.29.0",
+    "@babel/preset-env": "^7.29.5",
+    "babel-jest": "^30.4.1",
+    "jest": "^30.4.2",
+    "testcafe": "^3.7.4"
+  },
+  "jest": {
+    "testPathIgnorePatterns": ["/node_modules/", "/testcafe/"]
+  }
+}
